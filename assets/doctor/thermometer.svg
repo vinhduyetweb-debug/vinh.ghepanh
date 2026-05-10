@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="shine" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".75"/>
+      <stop offset=".55" stop-color="#ffffff" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#000000" stop-opacity=".10"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#5b3700" flood-opacity=".18"/>
+    </filter>
+  </defs>
+  <g filter="url(#softShadow)" stroke="#333" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"><path d="M235 88c0-30 24-54 54-54s54 24 54 54v226c34 20 57 57 57 99 0 63-48 113-111 113S178 476 178 413c0-42 23-79 57-99z" fill="#fff"/><path d="M289 119v274" fill="none" stroke="#FF6B9A" stroke-width="22"/><circle cx="289" cy="413" r="54" fill="#FF6B9A"/></g>
+</svg>

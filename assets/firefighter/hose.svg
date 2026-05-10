@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="shine" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".75"/>
+      <stop offset=".55" stop-color="#ffffff" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#000000" stop-opacity=".10"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#5b3700" flood-opacity=".18"/>
+    </filter>
+  </defs>
+  
+<g filter="url(#softShadow)" stroke="#333" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="106" y="288" width="260" height="110" rx="40" fill="#d5a14b"/>
+  <path d="M108 288c-45 0-73 21-73 55s28 55 73 55M366 288c45 0 73 21 73 55s-28 55-73 55" fill="#e63b2e"/>
+  <path d="M143 288v110M185 288v110M227 288v110M269 288v110M311 288v110" fill="none" stroke="#986d2c" stroke-width="9"/>
+  <path d="M236 288V158c0-38 31-69 69-69h44" fill="none"/>
+  <path d="M349 89l70-37 26 49-70 37z" fill="#333"/>
+  <path d="M392 75l31 58" fill="none" stroke="#e63b2e"/>
+</g>
+
+</svg>

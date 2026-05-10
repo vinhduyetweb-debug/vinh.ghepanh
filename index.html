@@ -1,87 +1,86 @@
 <!doctype html>
 <html lang="vi">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="theme-color" content="#FFF4CC" />
-  <title>Bé Ghép Đúng - Mini Worksheet App</title>
-  <link rel="manifest" href="manifest.json" />
-  <link rel="stylesheet" href="style.css?v=1" />
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+  <meta name="theme-color" content="#FFF4CC"/>
+  <title>Bé Ghép Đúng V2</title>
+  <link rel="manifest" href="manifest.json"/>
+  <link rel="stylesheet" href="style.css?v=2"/>
 </head>
 <body>
-  <main class="app">
-    <header class="hero">
-      <div class="heroText">
-        <div class="badge">🎒 Mini Worksheet Game</div>
-        <h1>Bé Ghép Đúng</h1>
-        <p>Kéo đúng hình, học thật nhanh ✨</p>
-      </div>
-      <div class="mascot" aria-hidden="true">🐻</div>
-    </header>
-
-    <section class="controlPanel no-print">
-      <div class="field">
-        <label>Chủ đề</label>
-        <select id="themeSelect"></select>
-      </div>
-      <div class="field">
-        <label>Độ tuổi</label>
-        <select id="ageSelect">
-          <option value="3-4">3–4 tuổi</option>
-          <option value="5-6" selected>5–6 tuổi</option>
-          <option value="7-8">7–8 tuổi</option>
-        </select>
-      </div>
-      <div class="actions">
-        <button id="newBtn" class="btn primary">🔄 Tạo bài mới</button>
-        <button id="checkBtn" class="btn success">✅ Kiểm tra</button>
-        <button id="answerBtn" class="btn">👀 Đáp án</button>
-        <button id="printBtn" class="btn accent">🖨 In/PDF</button>
-      </div>
-    </section>
-
-    <section class="scoreBar no-print">
-      <div>
-        <strong id="scoreText">Sẵn sàng chơi!</strong>
-        <span id="hintText">Kéo các hình bên dưới vào đúng ô.</span>
-      </div>
-      <div class="stars" id="stars">☆☆☆</div>
-    </section>
-
-    <section id="worksheet" class="worksheet">
-      <div class="worksheetTop">
-        <div>
-          <h2 id="worksheetTitle">Chủ đề: Lính cứu hỏa</h2>
-          <p id="worksheetSubtitle">Nhìn nhân vật chính và ghép đúng các đồ vật liên quan.</p>
-        </div>
-        <div class="miniLogo">Bé Ghép Đúng</div>
-      </div>
-
-      <div class="worksheetBody">
-        <aside class="mainCharacter">
-          <div id="characterArt" class="characterArt"></div>
-          <div class="characterLabel" id="characterLabel">Lính cứu hỏa</div>
-        </aside>
-
-        <div class="dropGrid" id="dropGrid"></div>
-      </div>
-    </section>
-
-    <section class="tray no-print">
-      <h3>🧩 Kéo hình vào ô trống</h3>
-      <div id="itemTray" class="itemTray"></div>
-    </section>
-  </main>
-
-  <div id="celebration" class="celebration hidden no-print">
-    <div class="popCard">
-      <div class="bigEmoji">🎉</div>
-      <h2 id="celebrationTitle">Giỏi quá!</h2>
-      <p id="celebrationText">Bé đã ghép đúng rất nhiều hình.</p>
-      <button id="closeCelebration" class="btn primary">Chơi tiếp</button>
+<main class="app">
+  <header class="hero no-print">
+    <div>
+      <div class="pill">✨ Mini Worksheet Premium</div>
+      <h1>Bé Ghép Đúng</h1>
+      <p>Kéo đúng hình, học thật nhanh.</p>
     </div>
-  </div>
+    <div class="mascot">🐻</div>
+  </header>
 
-  <script src="app.js?v=1"></script>
+  <section class="panel no-print">
+    <div class="field">
+      <label>Chủ đề</label>
+      <select id="themeSelect"></select>
+    </div>
+    <div class="field">
+      <label>Chế độ</label>
+      <select id="modeSelect">
+        <option value="play">Chơi online</option>
+        <option value="blank">Bản trắng để in</option>
+        <option value="answer">Bản đáp án</option>
+      </select>
+    </div>
+    <div class="actions">
+      <button id="newBtn" class="btn primary">🔄 Tạo lại</button>
+      <button id="checkBtn" class="btn good">✅ Kiểm tra</button>
+      <button id="answerBtn" class="btn">👀 Đáp án</button>
+      <button id="printBtn" class="btn accent">🖨 In/PDF</button>
+    </div>
+  </section>
+
+  <section class="status no-print">
+    <div>
+      <b id="scoreText">Sẵn sàng chơi!</b>
+      <span id="hintText">Kéo các hình đẹp bên dưới vào đúng ô.</span>
+    </div>
+    <div id="stars" class="stars">☆☆☆</div>
+  </section>
+
+  <section id="worksheet" class="worksheet">
+    <div class="sheetHeader">
+      <div>
+        <h2 id="sheetTitle">Chủ đề</h2>
+        <p id="sheetSubtitle">Nhìn hình lớn và ghép đúng các đồ vật liên quan.</p>
+      </div>
+      <div class="brand">Bé Ghép Đúng</div>
+    </div>
+
+    <div class="sheetBody">
+      <aside class="characterBox">
+        <img id="characterImg" alt="Nhân vật chính"/>
+        <div id="characterLabel" class="characterLabel"></div>
+      </aside>
+      <div id="dropGrid" class="dropGrid"></div>
+    </div>
+  </section>
+
+  <section class="tray no-print">
+    <h3>🧩 Bộ hình để ghép</h3>
+    <div id="itemTray" class="itemTray"></div>
+  </section>
+</main>
+
+<div id="celebration" class="celebration hidden no-print">
+  <div class="celeCard">
+    <div class="big">🎉</div>
+    <h2>Xuất sắc!</h2>
+    <p>Bé đã ghép đúng tất cả hình.</p>
+    <button id="closeCelebration" class="btn primary">Chơi tiếp</button>
+  </div>
+</div>
+
+<script src="app.js?v=2"></script>
 </body>
 </html>
