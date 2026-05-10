@@ -22,3 +22,44 @@ select{border:3px solid #ffe08a;border-radius:18px;background:#fffdf3;color:var(
 @keyframes bounce{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-10px) rotate(3deg)}}@keyframes pop{from{transform:scale(.82);opacity:.2}to{transform:scale(1);opacity:1}}@keyframes sparkle{from{transform:translateY(0) scale(.5);opacity:1}to{transform:translateY(-80px) scale(1.5);opacity:0}}
 @media(max-width:850px){.app{padding:10px}.hero{border-radius:26px;padding:14px}.mascot{font-size:52px}.panel{grid-template-columns:1fr 1fr}.actions{grid-column:1/-1;justify-content:stretch}.actions .btn{flex:1 1 140px}.sheetBody{grid-template-columns:1fr}.characterBox{min-height:300px}.characterBox img{max-height:280px}.dropGrid{grid-template-columns:repeat(2,1fr);gap:12px}.dropSlot{min-height:130px}.itemTray{grid-template-columns:repeat(3,1fr);gap:8px}.dragItem{min-height:96px}.dragItem img{width:62px;height:62px}.dropSlot .dragItem img{width:74px;height:74px}}
 @media print{body{background:white}.no-print{display:none!important}.app{max-width:none;padding:0}.worksheet{box-shadow:none;border:0;border-radius:0;padding:10mm}.worksheet:after{display:none}.sheetBody{grid-template-columns:32% 1fr}.characterBox{min-height:210mm;background:white;border:0}.characterBox img{max-height:195mm}.dropGrid{gap:12mm}.dropSlot{min-height:43mm;border:1.8mm solid #777;box-shadow:none}.slotName{display:none}.dropSlot:before{display:none}.answerMode .dropSlot .dragItem{display:grid!important}.blankMode .dropSlot .dragItem{display:none!important}}
+
+
+/* V3 mobile/iPad drag fix */
+.dragItem{
+  touch-action:none;
+  -webkit-user-select:none;
+  user-select:none;
+  -webkit-touch-callout:none;
+}
+.dragItem img{
+  pointer-events:none;
+  -webkit-user-drag:none;
+  user-select:none;
+}
+.dropSlot{
+  touch-action:none;
+}
+.dragItem.selected{
+  outline:4px solid var(--pink);
+  box-shadow:0 0 0 6px rgba(255,107,154,.22),0 8px 0 rgba(91,55,0,.12);
+  transform:translateY(-3px) scale(1.04);
+}
+.dragItem.isPointerDragging{
+  pointer-events:none;
+}
+.dragGhost{
+  position:fixed;
+  z-index:9999;
+  pointer-events:none;
+  opacity:.98;
+  transform:scale(1.05) rotate(-2deg);
+  box-shadow:0 18px 45px rgba(91,55,0,.28);
+}
+@media(max-width:850px){
+  .sheetBody,.dropGrid,.itemTray,.tray,.worksheet{
+    touch-action:pan-y;
+  }
+  .dragItem,.dropSlot{
+    touch-action:none;
+  }
+}

@@ -1,4 +1,4 @@
-# Bé Ghép Đúng V2
+# Bé Ghép Đúng V3
 
 Bản V2 đã thay emoji bằng bộ asset SVG minh họa đồng bộ, đẹp hơn để giống worksheet in.
 
@@ -12,3 +12,10 @@ Bản V2 đã thay emoji bằng bộ asset SVG minh họa đồng bộ, đẹp h
 
 ## Deploy
 Kéo toàn bộ thư mục lên Vercel/Netlify. Không cần build.
+
+
+## Cập nhật V3
+- Fix kéo-thả trên điện thoại và iPad bằng Pointer Events.
+- Thêm cơ chế chạm chọn hình rồi chạm ô để đặt.
+- Giữ HTML5 drag/drop cho laptop/desktop.
+- Tắt touch-callout/native image drag để tránh Safari iOS chặn thao tác.
